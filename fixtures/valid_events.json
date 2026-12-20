@@ -1,0 +1,193 @@
+[
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "view_item_list",
+    "ecommerce": {
+      "item_list_id": "skincare",
+      "item_list_name": "Skincare",
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "item_name": "Vitamin C Serum 30ml",
+          "item_brand": "Sample Beauty",
+          "item_category": "Skincare",
+          "price": 145,
+          "index": 0
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "item_brand": "Sample Beauty",
+          "item_category": "Skincare",
+          "price": 120,
+          "index": 1
+        }
+      ]
+    }
+  },
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "view_item",
+    "ecommerce": {
+      "currency": "AED",
+      "value": 145,
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "item_name": "Vitamin C Serum 30ml",
+          "item_brand": "Sample Beauty",
+          "item_category": "Skincare",
+          "price": 145,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "add_to_cart",
+    "ecommerce": {
+      "currency": "AED",
+      "value": 265,
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "item_name": "Vitamin C Serum 30ml",
+          "price": 145,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "begin_checkout",
+    "ecommerce": {
+      "currency": "AED",
+      "value": 265,
+      "coupon": "WELCOME10",
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "item_name": "Vitamin C Serum 30ml",
+          "price": 145,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "add_shipping_info",
+    "ecommerce": {
+      "currency": "AED",
+      "value": 265,
+      "shipping_tier": "Dubai next day delivery",
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "item_name": "Vitamin C Serum 30ml",
+          "price": 145,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "add_payment_info",
+    "ecommerce": {
+      "currency": "AED",
+      "value": 265,
+      "payment_type": "Card",
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "item_name": "Vitamin C Serum 30ml",
+          "price": 145,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "purchase",
+    "ecommerce": {
+      "transaction_id": "DXB-100241",
+      "currency": "AED",
+      "value": 265,
+      "tax": 12.62,
+      "shipping": 0,
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "item_name": "Vitamin C Serum 30ml",
+          "price": 145,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "event": "purchase",
+    "transaction_id": "AUH-100242",
+    "currency": "AED",
+    "value": 178.5,
+    "tax": 8.5,
+    "shipping": 20,
+    "items": [
+      {
+        "item_id": "RTL-OUD-012",
+        "item_name": "Oud Eau de Parfum 50ml",
+        "item_category": "Fragrance",
+        "price": 178.5,
+        "quantity": 1
+      }
+    ]
+  }
+]

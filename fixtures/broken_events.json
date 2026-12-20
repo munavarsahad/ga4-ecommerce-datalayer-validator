@@ -1,0 +1,141 @@
+[
+  {
+    "ecommerce": null
+  },
+  {
+    "event": "view_item",
+    "ecommerce": {
+      "currency": "aed",
+      "value": 89,
+      "items": [
+        {
+          "item_id": "BTY-LIP-004",
+          "item_name": "Matte Lipstick",
+          "price": "89.00",
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "event": "add_to_cart",
+    "ecommerce": {
+      "currency": "DHS",
+      "value": 240,
+      "items": [
+        {
+          "item_name": "Rose Face Mist 100ml",
+          "price": 80,
+          "quantity": 3
+        }
+      ]
+    }
+  },
+  {
+    "event": "begin_checkout",
+    "ecommerce": {
+      "currency": "AED",
+      "value": 310,
+      "items": [
+        {
+          "item_id": "RTL-OUD-012",
+          "item_name": "Oud Eau de Parfum 50ml",
+          "price": 178.5,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120
+        }
+      ]
+    }
+  },
+  {
+    "event": "purchase",
+    "ecommerce": {
+      "currency": "AED",
+      "value": 240,
+      "shipping": 0,
+      "items": [
+        {
+          "item_id": "BTY-MST-100",
+          "item_name": "Rose Face Mist 100ml",
+          "price": 80,
+          "quantity": 3
+        }
+      ]
+    }
+  },
+  {
+    "event": "purchase",
+    "ecommerce": {
+      "transaction_id": "DXB-100310",
+      "currency": "AED",
+      "value": 298.5,
+      "tax": 14.21,
+      "shipping": 0,
+      "items": [
+        {
+          "item_id": "RTL-OUD-012",
+          "item_name": "Oud Eau de Parfum 50ml",
+          "price": 178.5,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "event": "purchase",
+    "ecommerce": {
+      "transaction_id": "DXB-100310",
+      "currency": "AED",
+      "value": 298.5,
+      "tax": 14.21,
+      "shipping": 0,
+      "items": [
+        {
+          "item_id": "RTL-OUD-012",
+          "item_name": "Oud Eau de Parfum 50ml",
+          "price": 178.5,
+          "quantity": 1
+        },
+        {
+          "item_id": "BTY-CRM-050",
+          "item_name": "Hydrating Night Cream 50ml",
+          "price": 120,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "event": "purchase",
+    "ecommerce": {
+      "transaction_id": "SHJ-100311",
+      "value": 60,
+      "items": []
+    }
+  },
+  {
+    "event": "Purchase",
+    "ecommerce": {
+      "transaction_id": "DXB-100312",
+      "currency": "USD",
+      "value": "45,00",
+      "items": [
+        {
+          "item_id": "BTY-SER-030",
+          "price": 145,
+          "quantity": 0
+        }
+      ]
+    }
+  }
+]
